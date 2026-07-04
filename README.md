@@ -1,41 +1,49 @@
 # Whistle Frontend Assessment
 
-This project is built using React and Vite as part of the Frontend Developer Take-Home Assessment.
+This project is built using React and Vite for the Frontend Developer Take-Home Assessment.
 
-I recreated the main sections from the provided Figma design and made them responsive for desktop and mobile screens.
+I recreated sections from the provided Whistle Figma design and made the page responsive for desktop, tablet, and mobile screens.
 
 ## Features
 
 - Sticky Navbar
+- Animated Call Button
+- Pricing Offer Strip
 - Hero Section
-- Pricing Strip
+- Free Scan Form
+- Why Whistle Section
+- Clinic Banner
 - Happy Smilers Section
-- Product Section with API
+- Product Section with API data
 - FAQ Accordion
 - Footer
 
 ## API Used
 
-I used the DummyJSON Products API.
+I used the DummyJSON Products API:
 
-https://dummyjson.com/products
+`https://dummyjson.com/products`
 
 The Product Section includes:
 
-- Fetching data using useEffect
-- State management using useState
-- Loading Skeleton
-- Error Message
-- Retry Button
+- Data fetching using `useEffect`
+- State management using `useState`
+- Skeleton loading state
+- Error handling
+- Retry button
 - Pagination
+- Responsive product cards
 
-## Interaction
+## Interactions
 
-The project includes:
+The project includes a few interactions:
 
-- FAQ Accordion (Expand/Collapse)
-- Product Card Hover Effect
-- Animated Call Button
+- FAQ expand and collapse
+- Product card hover effect
+- Animated call button in the navbar
+- Free Scan form inputs and radio buttons
+- Form checkbox interaction
+- Find Clinic button hover effect
 
 ## Project Setup
 
@@ -51,34 +59,59 @@ Run the project:
 npm run dev
 ```
 
-The application runs at:
+The project will run locally at:
 
-```
+```text
 http://localhost:5173
 ```
 
-## Folder Structure
+## Project Structure
 
-```
-src
+```text
+src/
+├── components/
+│   ├── ClinicBanner.jsx
+│   ├── ClinicBanner.css
+│   ├── FaqAccordion.jsx
+│   ├── FaqAccordion.css
+│   ├── Footer.jsx
+│   ├── Footer.css
+│   ├── HappySmilers.jsx
+│   ├── HappySmilers.css
+│   ├── Hero.jsx
+│   ├── Hero.css
+│   ├── Navbar.jsx
+│   ├── Navbar.css
+│   ├── PricingStrip.jsx
+│   ├── PricingStrip.css
+│   ├── ProductSection.jsx
+│   ├── ProductSection.css
+│   ├── ScanForm.jsx
+│   ├── ScanForm.css
+│   ├── WhyWhistle.jsx
+│   └── WhyWhistle.css
 │
-├── components
-├── data
+├── data/
+│   └── faqData.js
+│
 ├── App.jsx
-├── main.jsx
+├── index.css
+└── main.jsx
 ```
 
 ## My Approach
 
-I created each section as a separate React component to keep the code clean and easy to understand.
+I created each section as a separate React component so the code is easier to read and maintain.
 
-For the Product Section, I used a public API and displayed the data using React Hooks. I also added loading, error handling, and pagination for a better user experience.
+I used custom CSS to match the Figma design and added responsive styles for different screen sizes. For the dynamic section, I used the DummyJSON Products API with loading, error, retry, and pagination states.
 
-The layout is responsive and works on desktop, tablet, and mobile devices.
+I also added interactions such as the FAQ accordion, navbar call button animation, form controls, and card hover effects.
 
 ## Notes
 
 - Built with React and Vite
-- Used custom CSS only
-- No UI libraries were used
-- Images are stored in the public/assets folder
+- Used functional components and React Hooks
+- Used custom CSS
+- No UI component library was used
+- Images are stored in the `public/assets` folder
+- The layout is responsive for desktop, tablet, and mobile
