@@ -1,0 +1,62 @@
+.pricing-strip{
+    width:100%;
+    height:32px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:linear-gradient(
+        90deg,
+        #DDF6D5 0%,
+        #EAF8E1 20%,
+        #E6F5FB 55%,
+        #D7EFFF 100%
+    );
+
+    border-top:1px solid rgba(0,0,0,.05);
+    border-bottom:1px solid rgba(0,0,0,.05);
+}
+
+.pricing-strip p{
+
+    margin:0;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    color:#222;
+}
+
+.old-price{
+
+    color:#888;
+
+    text-decoration:line-through;
+}
+
+.new-price{
+
+    color:#222;
+
+    font-weight:700;
+}
+
+@media(max-width:768px){
+
+.pricing-strip{
+
+    height:20px;
+}
+
+.pricing-strip p{
+
+    font-size:9px;
+
+    text-align:center;
+
+    padding:0 10px;
+}
+
+}

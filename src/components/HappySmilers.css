@@ -1,0 +1,50 @@
+.happy-smilers {
+  padding: 70px 0;
+  background: #fff;
+}
+
+.happy-smilers .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.happy-smilers h2 {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 45px;
+}
+
+.happy-image {
+  display: flex;
+  justify-content: center;
+}
+
+.happy-image img {
+  width: 100%;
+  max-width: 1150px;
+  display: block;
+}
+
+@media (max-width: 992px) {
+  .happy-smilers h2 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 768px) {
+  .happy-smilers {
+    padding: 50px 20px;
+  }
+
+  .happy-smilers h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+  }
+
+  .happy-image img {
+    width: 100%;
+  }
+}

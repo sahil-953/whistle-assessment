@@ -1,0 +1,195 @@
+
+
+.navbar{
+    position:sticky;
+    top:0;
+    left:0;
+    width:100%;
+    background:#fff;
+    z-index:999;
+    box-shadow:0 2px 12px rgba(0,0,0,.06);
+}
+
+.container{
+    width:87%;
+    max-width:1280px;
+    margin:auto;
+}
+
+.navbar-container{
+
+    height:78px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+}
+
+
+
+.logo img{
+
+    width:140px;
+
+    display:block;
+}
+
+
+
+.call-btn{
+
+    width:56px;
+    height:56px;
+
+    border-radius:999px;
+
+    background:#8B5CF6;
+
+    color:#fff;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    overflow:hidden;
+
+    text-decoration:none;
+
+    transition:all .4s ease;
+
+    box-shadow:0 10px 25px rgba(139,92,246,.35);
+
+    flex-shrink:0;
+}
+
+.call-btn.expand{
+
+    width:215px;
+
+    padding:0 20px;
+}
+
+.phone-icon{
+
+    min-width:24px;
+
+    font-size:24px;
+}
+
+.call-btn span{
+
+    white-space:nowrap;
+
+    width:0;
+
+    opacity:0;
+
+    overflow:hidden;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    transition:.35s;
+}
+
+.call-btn.expand span{
+
+    width:auto;
+
+    opacity:1;
+}
+
+.call-btn:hover{
+
+    background:#7C3AED;
+
+    transform:translateY(-2px);
+}
+
+
+
+.shake{
+
+    animation:ring .9s infinite;
+}
+
+@keyframes ring{
+
+0%{transform:rotate(0deg);}
+10%{transform:rotate(-18deg);}
+20%{transform:rotate(18deg);}
+30%{transform:rotate(-15deg);}
+40%{transform:rotate(15deg);}
+50%{transform:rotate(-10deg);}
+60%{transform:rotate(10deg);}
+70%{transform:rotate(-5deg);}
+80%{transform:rotate(5deg);}
+90%{transform:rotate(-2deg);}
+100%{transform:rotate(0deg);}
+
+}
+
+
+
+@media (max-width:992px){
+
+.logo img{
+    width:130px;
+}
+
+.call-btn.expand{
+    width:200px;
+}
+
+}
+
+
+
+@media (max-width:768px){
+
+.container{
+    width:92%;
+}
+
+.navbar-container{
+
+    height:70px;
+}
+
+.logo img{
+
+    width:120px;
+}
+
+
+
+.call-btn{
+
+    width:50px !important;
+    height:50px;
+    padding:0;
+}
+
+.call-btn.expand{
+
+    width:50px;
+}
+
+.call-btn span{
+
+    display:none;
+}
+
+.phone-icon{
+
+    font-size:22px;
+}
+
+}

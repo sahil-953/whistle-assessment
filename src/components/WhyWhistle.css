@@ -1,0 +1,177 @@
+
+
+.why-whistle{
+    width:100%;
+    padding:80px 0;
+    background:#fff;
+}
+
+.why-whistle .container{
+    width:90%;
+   max-width:1220px;
+    margin:auto;
+}
+
+.why-whistle h2{
+    text-align:center;
+    font-size:32px;
+    font-weight:700;
+    color:#202124;
+    margin-bottom:38px;
+}
+
+
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+
+
+.why-card{
+background:#EEF7FD;
+    border-radius:14px;
+    overflow:hidden;
+    transition:all .35s ease;
+    box-shadow:0 2px 10px rgba(0,0,0,.04);
+}
+
+.why-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 40px rgba(0,0,0,.12);
+}
+
+
+
+.why-image{
+    overflow:hidden;
+    height:205px;
+}
+
+.why-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    transition:transform .45s ease;
+}
+
+.why-card:hover img{
+    transform:scale(1.08);
+}
+
+
+
+.why-content{
+    padding:14px;
+}
+.why-content h3{
+
+    font-size:18px;
+
+    font-weight:700;
+
+    line-height:1.35;
+
+    margin-bottom:8px;
+
+    color:#202124;
+}
+
+.why-content p{
+
+    font-size:14px;
+
+    line-height:1.55;
+
+    color:#5F6368;
+
+    font-weight:400;
+}
+
+
+@media (max-width:992px){
+
+.why-whistle{
+    padding:60px 0;
+}
+
+.why-whistle h2{
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.why-grid{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.why-image{
+    height:230px;
+}
+
+}
+
+
+
+@media (max-width:768px){
+
+.why-whistle{
+    padding:50px 0;
+}
+
+.why-whistle .container{
+    width:92%;
+}
+
+.why-whistle h2{
+    font-size:26px;
+    margin-bottom:30px;
+}
+
+.why-grid{
+    grid-template-columns:1fr;
+    gap:22px;
+}
+
+.why-image{
+    height:220px;
+}
+
+.why-content{
+    padding:16px;
+}
+
+.why-content h3{
+    font-size:18px;
+}
+
+.why-content p{
+    font-size:14px;
+    line-height:1.6;
+}
+
+}
+
+
+
+@media (max-width:480px){
+
+.why-whistle h2{
+    font-size:26px;
+}
+
+.why-image{
+    height:200px;
+}
+
+.why-content h3{
+    font-size:17px;
+}
+
+.why-content p{
+    font-size:13px;
+}
+
+}

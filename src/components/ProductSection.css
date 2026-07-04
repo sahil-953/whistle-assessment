@@ -1,0 +1,309 @@
+.products{
+    padding:80px 0;
+    background:#f8f8f8;
+}
+
+.products .container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+.products h2{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:50px;
+    color:#222;
+}
+
+.product-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+}
+.product-card{
+    background:#fff;
+    border-radius:14px;
+    overflow:hidden;
+    transition:all .35s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+
+.product-card:hover img{
+    transform:scale(1.05);
+}
+
+.product-card img{
+
+    width:100%;
+    height:240px;
+    object-fit:cover;
+    display:block;
+    transition:transform .35s ease;
+}
+
+.product-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 40px rgba(0,0,0,.18);
+}
+.product-content{
+    padding:18px;
+}
+
+.product-content h3{
+    font-size:18px;
+    font-weight:600;
+    margin-bottom:8px;
+    color:#222;
+
+    white-space:nowrap;
+    overflow:hidden;
+    text-overflow:ellipsis;
+}
+
+.product-content p{
+    font-size:15px;
+    color:#777;
+    margin-bottom:16px;
+}
+
+.product-info{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    font-size:15px;
+    font-weight:600;
+}
+.product-info span:first-child{
+
+    color:#f59e0b;
+}
+
+.product-info span:last-child{
+
+    color:#8B5CF6;
+
+    font-weight:700;
+}
+
+.dots{
+
+    padding:0 6px;
+
+    font-size:22px;
+
+    color:#999;
+}
+.skeleton-title{
+
+    width:70%;
+
+    height:18px;
+
+    margin-top:18px;
+
+    border-radius:6px;
+
+    background:#e5e5e5;
+
+    animation:pulse 1.2s infinite;
+}
+@media(max-width:992px){
+
+.product-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+
+@media(max-width:768px){
+
+.products{
+    padding:50px 0;
+}
+
+.products h2{
+    font-size:30px;
+    margin-bottom:35px;
+}
+
+.product-grid{
+    grid-template-columns:1fr;
+    gap:20px;
+}
+
+.pagination{
+    gap:8px;
+}
+
+.pagination button{
+
+    min-width:38px;
+    height:38px;
+    font-size:14px;
+}
+
+.product-card img{
+    height:220px;
+}
+
+}
+
+.pagination{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    margin-top:45px;
+    flex-wrap:wrap;
+}
+
+.pagination button{
+
+    min-width:42px;
+    height:42px;
+    padding:0 14px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#f5f5f5;
+
+    cursor:pointer;
+
+    transition:all .3s ease;
+
+    font-size:15px;
+
+    font-weight:500;
+}
+.pagination button:hover{
+
+    background:#8B5CF6;
+    color:#fff;
+}
+
+.pagination button.active{
+
+    background:#8B5CF6;
+    color:#fff;
+}
+
+.pagination button:disabled{
+
+    opacity:.4;
+    cursor:not-allowed;
+}
+
+.skeleton-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+}
+
+.skeleton-image {
+  width: 100%;
+  height: 220px;
+  border-radius: 10px;
+  background: #e5e5e5;
+  animation: pulse 1.2s infinite;
+}
+
+.skeleton-text {
+  height: 14px;
+  border-radius: 6px;
+  margin-top: 15px;
+  background: #e5e5e5;
+  animation: pulse 1.2s infinite;
+}
+
+.skeleton-text.short {
+  width: 60%;
+}
+
+.skeleton-bottom {
+  width: 100%;
+  height: 18px;
+  margin-top: 20px;
+  border-radius: 6px;
+  background: #e5e5e5;
+  animation: pulse 1.2s infinite;
+}
+
+@keyframes pulse{
+
+0%{
+    opacity:.5;
+}
+
+50%{
+    opacity:1;
+}
+
+100%{
+    opacity:.5;
+}
+
+}
+.error-card{
+
+    grid-column:1/-1;
+
+    background:#fff;
+
+    border-radius:14px;
+
+    padding:70px 20px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.error-card h3{
+
+    color:#d32f2f;
+
+    margin-bottom:15px;
+
+    font-size:28px;
+}
+
+.error-card p{
+
+    color:#666;
+
+    margin-bottom:25px;
+}
+
+.error-card button{
+
+    border:none;
+
+    background:#8B5CF6;
+
+    color:#fff;
+
+    padding:12px 28px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.error-card button:hover{
+
+    background:#7347eb;
+}
